@@ -1,12 +1,11 @@
 import './App.css'
+import NavBar from './components/navbar'
 
 function App() {
-
   return (
-    <>
-      <h1 className='text-h1 '>APPOLLY WEBSITE</h1>
-      <hr />
-    </>
+    <div className='mx-6 overflow-y-auto'>
+      <NavBar />
+    </div>
   )
 }
 
