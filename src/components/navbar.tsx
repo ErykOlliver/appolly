@@ -1,6 +1,16 @@
-import Text from "../ui-kit/text";
+import { useState } from "react";
+
+const options = [
+    { label: "Home", href: "#" },
+    { label: "About", href: "#" },
+    { label: "Features", href: "#" },
+    { label: "Screenshot", href: "#" },
+    { label: "Blog", href: "#" },
+]
 
 export default function NavBar() {
+    const [IsOpen, setIsOpen] = useState(false);
+
     return (
         <div className="px-6 fixed w-full h-fit mt-10 font-josefin">
             <nav className='hidden'></nav>
@@ -8,9 +18,23 @@ export default function NavBar() {
                 <div className="w-fit rounded-sm py-6 px-3 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 absolute  bg-white">
                     <img className="w-20 h-auto" src="../../public/images/Logo4-1.webp" alt="" />
                 </div>
-                <img src="../../public/icons/menu-line.svg" alt="" />
+                <img onClick={() => setIsOpen(true)} src="../../public/icons/menu-line.svg" alt="" />
                 <button className="text-xs uppercase bg-Royal-blue text-white p-2 rounded-sm">Download</button>
             </div>
+            {IsOpen && (
+                <article>
+                    <header></header>
+                    <nav>
+                        <ul>
+                            {
+                                options.map((option, index) => (
+                                    <li key={index} className="inline-block mr-10">{option.label}</li>
+                                ))
+                            }
+                        </ul>
+                    </nav>
+                </article>
+            )}
         </div>
     )
 }
