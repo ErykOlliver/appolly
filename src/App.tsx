@@ -1,10 +1,12 @@
 import './App.css'
 import NavBar from './components/navbar'
+import HeroSection from './sections/hero-section'
 
 function App() {
   return (
-    <div className='mx-6 overflow-y-auto'>
+    <div className='w-screen overflow-y-auto'>
       <NavBar />
+      <HeroSection />
     </div>
   )
 }
