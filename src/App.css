@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+@theme {
+  --font-josefin: "Josefin Sans", sans-serif;
+
+  --color-Royal-blue: #5956E9;
+  --color-Black: #232233;
+  --color-Gray: #6C6C72;
+
+  --text-h1: 3.81em;
+  
+  --text-h2: 3.052em;
+  --leading-h2: 130%;
+  
+  --text-h3: 2.441em;
+  --leading-h3: 58.5px;
+  
+  --text-h4: 1.953em;
+  --leading-h4: 47.3px;
+
+  --text-h5: 1.563em;
+  --leading-h5: 37.5px;
+
+  --text-h6: 1.25em;
+  --leading-h6: 30px;
+
+  --text-h7: 1em;
+  --leading-h7: 24px
+
+  --text-h8: 0.8em;
+}
+
+#root {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
