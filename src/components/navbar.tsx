@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Button from "./button";
 
 const options = [
     { label: "Home", href: "#" },
@@ -19,7 +20,7 @@ export default function NavBar() {
                     <img className="w-20 h-auto" src="../../public/images/Logo4-1.webp" alt="" />
                 </div>
                 <img onClick={() => setIsOpen(true)} src="../../public/icons/menu-line.svg" alt="" />
-                <button className="text-xs uppercase bg-Royal-blue text-white p-2 rounded-sm">Download</button>
+                <Button button_type="solid" bcolor="Royal-blue" tcolor="white">Download</Button>
             </div>
             {IsOpen && (
                 <article>
@@ -28,7 +29,9 @@ export default function NavBar() {
                         <ul>
                             {
                                 options.map((option, index) => (
-                                    <li key={index} className="inline-block mr-10">{option.label}</li>
+                                    <li key={index} className="inline-block mr-10">
+                                        <Button button_type="ghost" tcolor="white" bcolor="Gray">{option.label}</Button>
+                                    </li>
                                 ))
                             }
                         </ul>
