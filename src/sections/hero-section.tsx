@@ -2,7 +2,7 @@ import Text from "../ui-kit/text";
 
 export default function HeroSection() {
     return (
-        <section className="flex flex-col justify-center pt-60 pb-20 gap-15 items-center w-full min-h-screen bg-cover bg-center bg-no-repeat px-6" style={{ backgroundImage: "url('../public/images/Rectangle-14-_1_.webp')" }}>
+        <section className="flex flex-col justify-center pt-60 pb-20 gap-15 items-center w-full min-h-screen bg-cover bg-center bg-no-repeat px-6" style={{ backgroundImage: "url('../public/images/Background Image.webp')" }}>
             <div className="relative w-fit">
                 <div className="w-full h-85 border-8 absolute -top-4 left-3 border-purple-300/30"></div>
                 <article className="w-[99%] h-auto bg-white p-6 relative right-0 z-10 flex flex-col gap-2.5">

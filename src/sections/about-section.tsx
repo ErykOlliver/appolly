@@ -3,7 +3,7 @@ import Text from "../ui-kit/text"
 
 export default function AboutSection() {
     return (
-        <section className="flex flex-col justify-start pt-40 pb-20 gap-15 items-center w-full min-h-screen bg-white px-6">
+        <section className="flex flex-col justify-start pt-30 pb-20 gap-15 items-center w-full min-h-screen bg-white px-6">
             <header className="flex flex-col justify-start items-center gap-5">
                 <Text cap="uppercase" size="h5" alighn="text-center" line_height="h5" color="Black" tag="h5">
                     About Our App
