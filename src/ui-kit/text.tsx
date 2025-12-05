@@ -1,4 +1,5 @@
 type tags = "h1" | "h2" | "h3" | "h4" | "h5" | "h6" | "p" | "span" | "caption"
+type caps = "uppercase" | "lowercase" | "normal-case"
 
 const sizes = {
     h1: "text-h1",
@@ -22,10 +23,10 @@ const lheights = {
 }
 
 const colors = {
-    "Royal-blue": "Royal-blue",
-    "Gray": "Gray",
-    "Black": "Black",
-    "white": "white"
+    "Royal-blue": "text-Royal-blue",
+    "Gray": "text-Gray",
+    "Black": "text-Black",
+    "white": "text-white"
 }
 
 type sizes = keyof typeof sizes
@@ -37,9 +38,10 @@ type props = {
     tag: tags
     line_height: lheights
     color: colors
+    cap?: caps
     children: React.ReactNode
 }
 
 export default function Text(props: props) {
-    return <props.tag className={`font-josefin ${sizes[props.size]} ${lheights[props.line_height]} text-${colors[props.color]} `}>{props.children}</props.tag>
+    return <props.tag className={`font-josefin ${props.cap} ${sizes[props.size]} ${lheights[props.line_height]} ${colors[props.color]} `}>{props.children}</props.tag>
 }
