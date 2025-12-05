@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import Button from "./button";
+import Button from "../ui-kit/button";
 import { X } from "lucide-react";
 
 const options = [
@@ -24,11 +24,11 @@ export default function NavBar() {
     return (
         <div className="px-6 fixed w-full h-fit mt-10 font-josefin z-20">
             <nav className='hidden'></nav>
-            <div className='flex relative rounded-sm shadow-lg justify-between px-2 py-1.5 bg-white w-full'>
-                <div className="w-fit rounded-sm py-6 px-3 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 absolute  bg-white">
+            <div className='flex relative rounded-sm shadow-sm items-center justify-between pl-2 pr-1 py-1.5 bg-white w-full'>
+                <div className="w-fit rounded-sm shadow-md py-6 px-3 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 absolute  bg-white">
                     <img className="w-20 h-auto" src="../../public/images/Logo4-1.webp" alt="" />
                 </div>
-                <img onClick={() => setIsOpen(true)} src="../../public/icons/menu-line.svg" alt="" />
+                <img className="size-7" onClick={() => setIsOpen(true)} src="../../public/icons/menu-line.svg" alt="" />
                 <Button size="h8" button_type="solid" bcolor="Royal-blue" tcolor="white">Download</Button>
             </div>
             {IsOpen && (

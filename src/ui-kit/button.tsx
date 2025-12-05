@@ -36,7 +36,7 @@ export default function Button(props: props) {
     const render = () => {
         switch (props.button_type) {
             case "solid": return (
-                <button className={`font-josefin text-xs uppercase hover:cursor-pointer p-2 rounded-sm ${sizes[props.size]} bg-${props.bcolor} text-${props.tcolor}`}>{props.children}</button>
+                <button className={`font-josefin text-xs uppercase hover:cursor-pointer p-2.5 rounded-sm ${sizes[props.size]} bg-${props.bcolor} text-${props.tcolor}`}>{props.children}</button>
             )
             case "outlined": return (
                 <a className={`font-josefin hover:cursor-pointer ${props.cap} ${sizes[props.size]} text-${props.tcolor} underline`}>{props.children}</a>

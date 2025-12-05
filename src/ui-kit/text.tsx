@@ -1,5 +1,6 @@
 type tags = "h1" | "h2" | "h3" | "h4" | "h5" | "h6" | "p" | "span" | "caption"
 type caps = "uppercase" | "lowercase" | "normal-case"
+type aligns = "text-left" | "text-center" | "text-right"
 
 const sizes = {
     h1: "text-h1",
@@ -39,9 +40,10 @@ type props = {
     line_height: lheights
     color: colors
     cap?: caps
+    alighn?: aligns
     children: React.ReactNode
 }
 
 export default function Text(props: props) {
-    return <props.tag className={`font-josefin ${props.cap} ${sizes[props.size]} ${lheights[props.line_height]} ${colors[props.color]} `}>{props.children}</props.tag>
+    return <props.tag className={`w-full font-josefin ${props.alighn} ${props.cap} ${sizes[props.size]} ${lheights[props.line_height]} ${colors[props.color]} `}>{props.children}</props.tag>
 }
