@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Button from "./button";
+import { X } from "lucide-react";
 
 const options = [
     { label: "Home", href: "#" },
@@ -20,17 +21,19 @@ export default function NavBar() {
                     <img className="w-20 h-auto" src="../../public/images/Logo4-1.webp" alt="" />
                 </div>
                 <img onClick={() => setIsOpen(true)} src="../../public/icons/menu-line.svg" alt="" />
-                <Button button_type="solid" bcolor="Royal-blue" tcolor="white">Download</Button>
+                <Button size="h8" button_type="solid" bcolor="Royal-blue" tcolor="white">Download</Button>
             </div>
             {IsOpen && (
-                <article>
-                    <header></header>
-                    <nav>
-                        <ul>
+                <article className=" w-fit bg-white absolute shadow-lg top-0 px-5 py-6 rounded-xl">
+                    <header className="w-full flex items-center justify-end">
+                        <X className="size-7 right-0 bg-Royal-blue text-white rounded-full p-1" onClick={() => setIsOpen(false)} />
+                    </header>
+                    <nav className="mt-2">
+                        <ul className="flex flex-col gap-1.5">
                             {
                                 options.map((option, index) => (
-                                    <li key={index} className="inline-block mr-10">
-                                        <Button button_type="ghost" tcolor="white" bcolor="Gray">{option.label}</Button>
+                                    <li key={index} >
+                                        <Button size="h6" cap="uppercase" button_type="ghost" tcolor="Black">{option.label}</Button>
                                     </li>
                                 ))
                             }

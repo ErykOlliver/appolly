@@ -1,4 +1,3 @@
-import Text from "../ui-kit/text";
 
 export default function HeroSection() {
     return (
