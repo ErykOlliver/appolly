@@ -5,6 +5,7 @@ import FeaturesSection from './sections/features-section'
 import HeroSection from './sections/hero-section'
 import HowToUseSection from './sections/howtouse-section'
 import ScreenshotSection from './sections/screenshot-section'
+import TeamSection from './sections/team-section'
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
       <FeaturesSection />
       <ScreenshotSection />
       <HowToUseSection />
+      <TeamSection />
     </div>
   )
 }

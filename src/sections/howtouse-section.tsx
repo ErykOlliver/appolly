@@ -11,7 +11,7 @@ export default function HowToUseSection() {
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Viverra nunc ante velit vitae.
                 </Text>
             </header>
-            <div className="w-full h-auto absolute -bottom-2 translate-y-1/2 left-1/2 -translate-x-1/2 overflow-hidden">
+            <div className="w-full h-auto absolute -bottom-2 translate-y-1/2 left-1/2 -translate-x-1/2 z-10 overflow-hidden">
                 <video src="" poster="../../public/images/Image.png" className="w-full h-auto object-cover"></video>
             </div>
         </section>
