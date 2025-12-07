@@ -23,13 +23,21 @@ export default function ScreenshotSection() {
             </header>
 
             <article className="flex flex-col w-full justify-center items-center">
-                <div className="flex overflow-x-auto border w-full items-center justify-start snap-x snap-mandatory mx-5 gap-0">
-                    <img className="snap-center" src={screenshots[currentScreenshot].src} />
+                <div className="flex overflow-x-auto w-full items-center justify-start snap-x snap-mandatory mx-5 gap-0">
+                    <div
+                        className="flex mx-10 transition-transform duration-500 ease-out"
+                        style={{ transform: `translateX(-${currentScreenshot * 100}%)` }}
+                    >
+                        {screenshots.map((s, i) => (
+                            <img key={i} className="snap-center shrink-0" src={s.src} />
+                        ))}
+                    </div>
+
                 </div>
-                <div className="w-full border flex justify-center items-center p-0.5 gap-4.5">
+                <div className="w-full flex justify-center items-center p-0.5 gap-4.5">
                     {
                         screenshots.map((_, index) => (
-                            <button key={index} onClick={() => setCurrentScreenshot(index)} className="bg-Royal-blue size-5 rounded-full"></button>
+                            <button key={index} onClick={() => setCurrentScreenshot(index)} className={`bg-Royal-blue size-5 rounded-full ${index === currentScreenshot ? 'ring ring-offset-2' : 'ring-0 ring-offset-0'} ring-Royal-blue`}></button>
                         ))
                     }
                 </div>
