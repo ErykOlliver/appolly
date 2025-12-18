@@ -29,7 +29,7 @@ export default function ScreenshotSection() {
             </header>
 
             <article className="flex flex-col w-full justify-center items-center gap-2.5">
-                <div className="flex overflow-x-auto w-full items-center justify-start snap-x snap-mandatory mx-5 gap-0">
+                <div className="flex overflow-x-hidden w-full items-center justify-start snap-x snap-mandatory mx-5 gap-0">
                     <div
                         className="flex mx-10 transition-transform duration-500 ease-out"
                         style={{ transform: `translateX(-${currentScreenshot * 100}%)` }}
