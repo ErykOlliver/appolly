@@ -3,7 +3,7 @@ import Text from "../ui-kit/text";
 
 export default function BlogSection() {
     return (
-        <section className="flex flex-col justify-start pt-30 pb-20 gap-15 items-center w-full min-h-screen bg-white px-6">
+        <section className="flex flex-col relative justify-start pt-30 pb-20 gap-15 items-center w-full min-h-screen bg-white px-6">
             <header className="flex flex-col justify-start items-center gap-5">
                 <Text cap="uppercase" size="h5" alighn="text-center" line_height="h5" color="Black" tag="h5">
                     Our recent blog
@@ -29,19 +29,19 @@ export default function BlogSection() {
                     description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Viverra nunc ante velit vitae. Est tellus vitae, nullam lobortis enim."
                 />
             </article>
-            <article>
-                <div>
-                    <div>
+            <article className=" flex gap-2.5 border justify-center items-center flex-col shadow bg-white w-[90%] py-5 h-auto absolute -bottom-2 translate-y-1/2 left-1/2 -translate-x-1/2 z-10 overflow-hidden">
+                <div className="justify-center items-center flex flex-col">
+                    <div className="bg-Royal-blue size-10 rounded-full items-center flex justify-center">
                         <img src="../../public/icons/mail-fill.svg" alt="" />
                     </div>
                     <Text size="h6" line_height="h6" tag="h6" color="Black">info.design@gmail.com</Text>
                 </div>
-                <hr />
-                <div>
-                    <div>
-                        <img src="../../public/icons/mail-fill.svg" alt="" />
+                <hr className="w-[40%] border-2" />
+                <div className="justify-center items-center flex flex-col">
+                    <div className="bg-Royal-blue size-10 rounded-full items-center flex justify-center">
+                        <img src="../../public/icons/phone-fill.svg" alt="" />
                     </div>
-                    <Text size="h6" line_height="h6" tag="h6" color="Black">info.design@gmail.com</Text>
+                    <Text size="h6" line_height="h6" tag="h6" color="Black">+880 321 655 9985</Text>
                 </div>
             </article>
         </section>
