@@ -1,5 +1,6 @@
 import './App.css'
 import NavBar from './components/navbar'
+import Footer from './others/footer'
 import AboutSection from './sections/about-section'
 import BlogSection from './sections/blog-section'
 import CostumersSection from './sections/costumers-section'
@@ -21,6 +22,7 @@ function App() {
       <TeamSection />
       <CostumersSection />
       <BlogSection />
+      <Footer />
     </div>
   )
 }
